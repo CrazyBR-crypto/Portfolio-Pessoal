@@ -1,0 +1,86 @@
+<!DOCTYPE html> 
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Luis Henrique</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-mode"> 
+    <header>
+        <nav> 
+            <div class="nav-container">
+                <span class="logo">Luis Henrique Martins</span> 
+                <ul id="nav-menu">
+                    <li><a href="#sobre">Sobre mim</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <button id="theme-toggle" aria-label="Alternar tema">🌙</button> 
+                <button id="menu-toggle" aria-label="Abrir menu">☰</button> 
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="hero"> 
+            <div class="hero-content">
+                <h1>Sobre Mim</h1>
+                <p>Olá, me chamo Luis Henrique Martins, desenvolvedor web iniciante e desenvolvedor java, com interesses em programação, leitura e xadrez. Cursando Análise e Desenvolvimento de Sistemas.</p>
+            </div>
+        </section>
+
+        <section id="formacao">
+            <h1>Formação</h1>
+            <ul>
+                <li>Graduação em Análise e Desenvolvimento de Sistemas - UNINTER (em andamento, conclusão prevista para 2027)</li>
+                <li>Curso de Fundamentos da Programação Web, HTML, CSS, Javascript, Git e Github, Rocketseat, (concluído em 2024)</li>
+                <li>Curso de Java, Udemy, (conclusão em 2025)</li>
+                <li>Curso de Pentest, Desec Security, (concluído em 2021)</li>
+                <li>Curso de Javascript, Udemy, (concluído em 2024)</li>
+                <li>Curso de Inglês Mairo Vegara, Em Andamento</li>
+            </ul>
+        </section>
+
+        <section id="portfolio">
+            <h1>Portfólio</h1>
+            <p>Alguns projetos realizados:</p>
+            <div class="portfolio-grid"> 
+                <div class="card">
+                    <h2>Projeto 1</h2>
+                    <p>DevLinks</p>
+                    <a href="https://github.com/CrazyBR-crypto/DevLinks" target="_blank" class="btn">Ver Projeto</a>
+                </div>
+                <div class="card">
+                    <h2>Projeto 2</h2>
+                    <p>MyPages</p>
+                    <a href="https://github.com/CrazyBR-crypto/MyPage" target="_blank" class="btn">Ver Projeto</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h1>Contato</h1>
+            <form id="contact-form"> 
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" required></textarea>
+
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Luis Henrique Martins. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>
